@@ -13,5 +13,5 @@ export const getLLMConfig = (): LLMConfig => ({
     : 'llama-3.2-1b-instruct',
   defaultApiKey: process.env.LLM_API_KEY !== undefined && process.env.LLM_API_KEY !== ''
     ? process.env.LLM_API_KEY
-    : '',
+    : 'local_server',
 });
